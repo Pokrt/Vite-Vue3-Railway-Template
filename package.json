@@ -12,7 +12,7 @@
     "vue": "^3.2.25"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^2.3.3",
-    "vite": "^2.9.9"
+    "@vitejs/plugin-vue": "^6.1.2",
+    "vite": "^8.4.6"
   }
 }
